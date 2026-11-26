@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página não encontrada</title>
+<script>
+  // Endereços antigos (com maiúsculas) que mudaram de nome.
+  var movidos = { '/PiraComics-releases': '/piracomics-releases' };
+  for (var antigo in movidos) {
+    if (location.pathname.indexOf(antigo) === 0) {
+      location.replace(movidos[antigo] + location.pathname.slice(antigo.length) + location.search + location.hash);
+    }
+  }
+</script>
+</head>
+<body><p>Página não encontrada.</p></body>
+</html>
